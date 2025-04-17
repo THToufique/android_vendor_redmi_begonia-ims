@@ -1,0 +1,1 @@
+**This repository is no longer maintained** as the **`bootjars` files have been merged** directly into the main **[`vendor_redmi_begonia`](https://github.com/Saikrishna1504/vendor_redmi_begonia/commit/aac65ba1d358a0e5279779952763dfc17ce6a934)** directory.
